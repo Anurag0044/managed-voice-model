@@ -290,7 +290,9 @@ def test_config_from_env_and_repo_data_files(tmp_path: Path, monkeypatch: pytest
     repo_root = Path(__file__).resolve().parent.parent
     repo_store = FileStore(storage_mode="local", data_dir=repo_root / "data")
     assert len(repo_store.read_customers(validate_phones=True)) == 3
-    assert "Gupta Dairy Distributors" in repo_store.load_memory()
+    loaded_memory = repo_store.load_memory()
+    assert len(loaded_memory) > 0
+    assert "GOAL:" in loaded_memory
 
 
 def test_gcs_mode_round_trip_with_fake_client() -> None:
