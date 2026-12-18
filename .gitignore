@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+*.pyc
+.pytest_cache/
+data/call_log.jsonl
+data/*.tmp
+data/real_*.csv
+data/real_*.xlsx

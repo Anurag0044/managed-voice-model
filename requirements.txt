@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+httpx
+openpyxl
+google-cloud-storage
+python-dotenv
+pydantic
+pytest

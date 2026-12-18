@@ -1,0 +1,4 @@
+row_id,name,phone_number,customer_notes,call_status,attempt_id,detected_intent,collected_items,confirmed,callback_or_notes,transcript_summary,updated_at_ist
+CUST-001,Test User One,+919000000001,Prefers evening call,PENDING,,,,,,,
+CUST-002,Test User Two,+919000000002,Usually orders milk crates,PENDING,,,,,,,
+CUST-003,Test User Three,+919000000003,New contact,PENDING,,,,,,,
